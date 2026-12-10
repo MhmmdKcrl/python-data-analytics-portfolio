@@ -28,7 +28,7 @@ The notebook contains five practical exercises:
 
 ## Files
 
-- `Notebooks/Day3_Task.ipynb` — five string practice exercises.
-- `Assignments/ders_3_tapsiriqlar.pdf` — assignment instructions.
+- [Day3_Task.ipynb](Notebooks/Day3_Task.ipynb) — five string practice exercises.
+- [ders_3_tapsiriqlar.pdf](Assignments/ders_3_tapsiriqlar.pdf) — assignment instructions.
 
 The notebook was prepared in Google Colab and includes example outputs.
