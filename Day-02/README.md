@@ -37,7 +37,7 @@ My bonus solution expands the **University Life Simulator** into a student budge
 
 ## Files
 
-- `Notebooks/Day2_Task1.ipynb` — five main exercises and the bonus mini project.
-- `Assignments/Tapşırıq2.pdf` — assignment instructions.
+- [Day2_Task1.ipynb](Notebooks/Day2_Task1.ipynb) — five main exercises and the bonus mini project.
+- [Tapşırıq2.pdf](Assignments/Tap%C5%9F%C4%B1r%C4%B1q2.pdf) — assignment instructions.
 
 The notebook includes example inputs and outputs from Google Colab.
