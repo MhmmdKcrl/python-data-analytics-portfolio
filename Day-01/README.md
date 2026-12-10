@@ -37,8 +37,12 @@ The second notebook applies variables and arithmetic to familiar scenarios:
 
 ## Files
 
-- `Notebooks/Day1_Task1.ipynb` — introductory exercises.
-- `Notebooks/Day1_Task2.ipynb` — practical calculation exercises.
-- `Assignments/` — the simple and intermediate assignment PDFs.
+**Notebooks**
+- [Day1_Task1.ipynb](Notebooks/Day1_Task1.ipynb) — introductory exercises.
+- [Day1_Task2.ipynb](Notebooks/Day1_Task2.ipynb) — practical calculation exercises.
+
+**Assignment PDFs**
+- [Task 1 — Simple Level](Assignments/Tap%C5%9F%C4%B1r%C4%B1q1(Sad%C9%99).pdf)
+- [Task 1 — Intermediate Level](Assignments/Tap%C5%9F%C4%B1r%C4%B1q1(Orta).pdf)
 
 The notebooks were prepared in Google Colab and include the code and example outputs.
