@@ -1,6 +1,6 @@
 # Day 04 — Conditional Statements
 
-This folder contains the assignment brief and my Python practice notebook for **conditional statements**.
+This folder contains my Python practice notebook for **conditional statements**.
 
 ## Topics Covered
 
@@ -29,10 +29,9 @@ The notebook contains exercises based on everyday scenarios:
 
 A short floating-point arithmetic demonstration is also included at the end of the notebook.
 
-## Files
+## Notebook
 
-- [Assignment PDF](Assignments/Day_04_Assignment.pdf)
-- [Python practice notebook](Notebooks/Day_04_If_Conditions.ipynb)
+- [Day_04_If_Conditions.ipynb](Notebooks/Day_04_If_Conditions.ipynb)
 
 ## Tools
 

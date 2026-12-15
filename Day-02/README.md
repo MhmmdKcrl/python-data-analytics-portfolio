@@ -12,7 +12,7 @@ This session moves from fixed values to interactive programs that receive inform
 - Organizing results into readable reports with `print()`
 - Formatting output with line breaks and tab spacing
 
-## Assignments
+## Practical Exercises
 
 The notebook contains five scenario-based tasks:
 
@@ -24,7 +24,7 @@ The notebook contains five scenario-based tasks:
 
 ## Bonus Challenge — Python Master
 
-The bonus asks for one selected scenario to be developed into a mini project. Requirements include:
+The bonus expands the **University Life Simulator** into a mini project. Requirements include:
 
 - At least six variables and five `input()` calls.
 - Converting numeric input with `int()` or `float()`.
@@ -33,11 +33,8 @@ The bonus asks for one selected scenario to be developed into a mini project. Re
 - Use of `sep`, `end`, `\n`, and `\t`.
 - A report containing a title, entered information, and final results.
 
-My bonus solution expands the **University Life Simulator** into a student budget report.
-
-## Files
+## Notebook
 
 - [Day2_Task1.ipynb](Notebooks/Day2_Task1.ipynb) — five main exercises and the bonus mini project.
-- [Tapşırıq2.pdf](Assignments/Tap%C5%9F%C4%B1r%C4%B1q2.pdf) — assignment instructions.
 
-The notebook includes example inputs and outputs from Google Colab.
+The notebook includes the questions, code, and example inputs and outputs from Google Colab.

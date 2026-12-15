@@ -16,7 +16,7 @@ This session focuses on working with text data. The exercises use string methods
 - Formatting output with f-strings
 - Cleaning and standardizing text values
 
-## Assignments
+## Practical Exercises
 
 The notebook contains five practical exercises:
 
@@ -26,9 +26,8 @@ The notebook contains five practical exercises:
 4. **Share Your Music Taste** — collect an artist, song, and genre, then format them into a music profile.
 5. **Plan a Movie Night** — format a movie title, split a comma-separated list of friends, and count the invitees.
 
-## Files
+## Notebook
 
 - [Day3_Task.ipynb](Notebooks/Day3_Task.ipynb) — five string practice exercises.
-- [ders_3_tapsiriqlar.pdf](Assignments/ders_3_tapsiriqlar.pdf) — assignment instructions.
 
-The notebook was prepared in Google Colab and includes example outputs.
+The notebook was prepared in Google Colab and includes the questions, code, and example outputs.

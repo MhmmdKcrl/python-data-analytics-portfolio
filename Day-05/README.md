@@ -1,6 +1,6 @@
 # Day 05 — For Loops
 
-This folder contains the assignment brief and my Python practice notebook for **for loops** and repeated operations.
+This folder contains my Python practice notebook for **for loops** and repeated operations.
 
 ## Topics Covered
 
@@ -26,10 +26,9 @@ The notebook includes seven exercises:
 6. An ATM withdrawal simulation with balance checks and transaction totals
 7. A candidate screening exercise based on name, age, and work experience
 
-## Files
+## Notebook
 
-- [Assignment PDF](Assignments/Day_05_Assignment.pdf)
-- [Python practice notebook](Notebooks/Day_05_For_Loops.ipynb)
+- [Day_05_For_Loops.ipynb](Notebooks/Day_05_For_Loops.ipynb)
 
 ## Tools
 
