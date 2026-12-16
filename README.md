@@ -2,7 +2,7 @@
 
 A collection of Python exercises and beginner projects completed as part of my Data Analytics learning journey.
 
-This repository documents my practical progress from Python fundamentals to data-oriented problem solving. Each learning day contains a Google Colab notebook with the task descriptions, my solutions, and example outputs. A separate revision section brings together practical exercises from the first five days.
+This repository documents my practical progress from Python fundamentals to data-oriented problem solving. Each learning day contains a Google Colab notebook with task descriptions, solutions, and example outputs. A separate revision section brings together practical exercises from the first five days.
 
 ## Learning Progress
 
@@ -14,6 +14,7 @@ This repository documents my practical progress from Python fundamentals to data
 | [Day 04](Day-04/README.md) | Conditional statements: `if`, `elif`, `else`, logical operators, and nested conditions | Number classification, exam grading, ticket pricing, discounts, login validation, travel eligibility, and restaurant ordering |
 | [Day 05](Day-05/README.md) | `for` loops, `range()`, `break`, nested conditions, iteration, and accumulators | Repeated number checks, password attempts, product discounts, sentence analysis, exam evaluation, ATM simulation, and candidate screening |
 | [Day 06](Day-06/README.md) | `while` loops, condition-controlled repetition, counters, sentinel values, and accumulators | Countdown, password validation, running totals, multiplication table, digit counting, battery simulation, and guessing game |
+| [Day 07](Day-07/README.md) | Revision of fundamentals, input/output, arithmetic, conditions, loops, `break`, and basic list operations | 30 practical exercises covering calculations, number problems, games, and everyday scenarios |
 | [Revision — Days 01–05](Revision-01-05/README.md) | Combined practice from the first five days | Ten practical questions covering fundamentals, input, calculations, strings, conditions, and `for` loops |
 
 ## Repository Structure
@@ -38,6 +39,9 @@ python-data-analytics-portfolio/
 ├── Day-06/
 │   ├── Notebooks/
 │   └── README.md
+├── Day-07/
+│   ├── Notebooks/
+│   └── README.md
 ├── Revision-01-05/
 │   ├── Notebooks/
 │   └── README.md
@@ -52,7 +56,7 @@ python-data-analytics-portfolio/
 
 ## About
 
-The notebooks contain my own solutions to the course exercises. The repository will be updated as I progress through Python and apply it to data analytics tasks such as data cleaning, manipulation, analysis, and visualization.
+The notebooks contain my solutions to the course exercises. The repository will be updated as I progress through Python and apply it to data analytics tasks such as data cleaning, manipulation, analysis, and visualization.
 
 ---
 
