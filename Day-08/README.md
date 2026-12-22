@@ -22,6 +22,7 @@ This day introduces Python lists and common operations for creating, accessing, 
 | [List Operations and Methods](Notebooks/Day_08_List_Operations_and_Methods.ipynb) | 12 practical exercises covering list creation, indexing, adding/removing elements, sorting, reversing, slicing, and list length. |
 | [List Homework Exercises](Notebooks/Day_08_List_Homework_Exercises.ipynb) | 15 exercises divided into easy, intermediate, and more challenging levels. Includes filtering, grouping, duplicate removal, sales analysis, salary averages, and social media metrics. |
 | [List Exercises – Part 2](Notebooks/Day_08_List_Exercises_Part_2.ipynb) | Additional practice combining list operations, duplicate handling, filtering, sorting, and basic numerical analysis. |
+| [Additional List Methods Tasks](Notebooks/Day_08_Additional_List_Methods_Tasks.ipynb) | 5 exercises using list methods in shopping lists, scores, followers, food orders, and movie collections. |
 
 ## Practical Exercise Summary
 
@@ -54,6 +55,15 @@ The additional exercises reinforce:
 - Creating a list of even or positive numbers.
 - Removing duplicate values with list methods.
 
+### Notebook 4 – Additional List Methods Tasks
+
+Five practical exercises cover:
+- Updating a shopping list with `append()`, `extend()`, `remove()`, and `insert()`.
+- Removing a score, adding a new score, sorting in both directions, and using `pop()` and slicing.
+- Updating a followers list and extracting its first and last elements.
+- Modifying a food-order list with several list methods.
+- Adding, removing, inserting, sorting, reversing, and slicing a movie list.
+
 ## Review Notes
 
 The notebooks are preserved as submitted. The following points are worth remembering when reviewing the solutions:
@@ -64,6 +74,8 @@ The notebooks are preserved as submitted. The following points are worth remembe
 4. **Duplicate removal:** In the first task of Part 2, two specific values are removed once each. This works for the supplied data, but it is not a general method for removing every duplicate from an arbitrary list.
 5. **Reverse is not descending sort:** `reverse()` reverses the current order; it does not sort values from largest to smallest. Use `sort(reverse=True)` when numerical descending order is required.
 6. **Top three values:** In Part 2, the list is sorted in ascending order before taking the last three elements. The selected values are the three largest, but they remain in ascending order in the displayed slice.
+7. **Additional Task 2:** After sorting the scores in descending order, `pop()` removes the last (smallest) score. The subsequent `scores[:3]` therefore displays the three highest scores in descending order, as intended.
+8. **Additional Task 5:** The notebook sorts the movie names alphabetically and then reverses the list. This produces reverse alphabetical order; `reverse()` itself does not perform sorting.
 
 ## Skills Practiced
 

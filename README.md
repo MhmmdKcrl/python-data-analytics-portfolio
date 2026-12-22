@@ -15,7 +15,8 @@ This repository documents my practical progress from Python fundamentals to data
 | [Day 05](Day-05/README.md) | `for` loops, `range()`, `break`, nested conditions, iteration, and accumulators | Repeated number checks, password attempts, product discounts, sentence analysis, exam evaluation, ATM simulation, and candidate screening |
 | [Day 06](Day-06/README.md) | `while` loops, condition-controlled repetition, counters, sentinel values, and accumulators | Countdown, password validation, running totals, multiplication table, digit counting, battery simulation, and guessing game |
 | [Day 07](Day-07/README.md) | Revision of fundamentals, input/output, arithmetic, conditions, loops, `break`, and basic list operations | 30 practical exercises covering calculations, number problems, games, and everyday scenarios |
-| [Day 08](Day-08/README.md) | Lists, indexing, slicing, list methods, iteration, filtering, duplicate handling, sorting, and basic aggregation | 32 exercises covering list manipulation, student results, product and sales analysis, salaries, and social media metrics |
+| [Day 08](Day-08/README.md) | Lists, indexing, slicing, list methods, iteration, filtering, duplicate handling, sorting, and basic aggregation | 37 exercises covering list manipulation, student results, product and sales analysis, salaries, social media metrics, and additional list-method practice |
+| [Day 09](Day-09/README.md) | Tuples, sets, dictionaries, nested dictionaries, collection operations, and JSON conversion | 16 exercises covering tuple access, set comparisons, duplicate removal, dictionary updates, record filtering, inventory data, and JSON |
 | [Revision — Days 01–05](Revision-01-05/README.md) | Combined practice from the first five days | Ten practical questions covering fundamentals, input, calculations, strings, conditions, and `for` loops |
 
 ## Repository Structure
@@ -44,6 +45,9 @@ python-data-analytics-portfolio/
 │   ├── Notebooks/
 │   └── README.md
 ├── Day-08/
+│   ├── Notebooks/
+│   └── README.md
+├── Day-09/
 │   ├── Notebooks/
 │   └── README.md
 ├── Revision-01-05/
