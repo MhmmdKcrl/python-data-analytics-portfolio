@@ -19,6 +19,7 @@ This repository documents my practical progress from Python fundamentals to data
 | [Day 09](Day-09/README.md) | Tuples, sets, dictionaries, nested dictionaries, collection operations, and JSON conversion | 16 exercises covering tuple access, set comparisons, duplicate removal, dictionary updates, record filtering, inventory data, and JSON |
 | [Day 10](Day-10/README.md) | User-defined functions, parameters, arguments, function calls, return values, and basic function logic | 8 practical exercises and a 10-question review test covering reusable functions and calculations |
 | [Day 11](Day-11/README.md) | Error handling, common exceptions, `try`, `except`, `else`, `finally`, `raise`, and input validation | 8 exercises covering invalid input, division, list and dictionary access, custom validation, password rules, and perfect numbers |
+| [Day 12](Day-12/README.md) | NumPy arrays, aggregation, Boolean indexing, vectorized operations, reshaping, array attributes, and statistics | A store sales mini-project with 10 tasks and a bonus exercise |
 | [Revision — Days 01–05](Revision-01-05/README.md) | Combined practice from the first five days | Ten practical questions covering fundamentals, input, calculations, strings, conditions, and `for` loops |
 
 ## Repository Structure
@@ -58,6 +59,9 @@ python-data-analytics-portfolio/
 ├── Day-11/
 │   ├── Notebooks/
 │   └── README.md
+├── Day-12/
+│   ├── Notebooks/
+│   └── README.md
 ├── Revision-01-05/
 │   ├── Notebooks/
 │   └── README.md
@@ -67,6 +71,7 @@ python-data-analytics-portfolio/
 ## Tools
 
 - Python
+- NumPy
 - Google Colab
 - Jupyter Notebook
 
