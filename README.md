@@ -20,6 +20,7 @@ This repository documents my practical progress from Python fundamentals to data
 | [Day 10](Day-10/README.md) | User-defined functions, parameters, arguments, function calls, return values, and basic function logic | 8 practical exercises and a 10-question review test covering reusable functions and calculations |
 | [Day 11](Day-11/README.md) | Error handling, common exceptions, `try`, `except`, `else`, `finally`, `raise`, and input validation | 8 exercises covering invalid input, division, list and dictionary access, custom validation, password rules, and perfect numbers |
 | [Day 12](Day-12/README.md) | NumPy arrays, aggregation, Boolean indexing, vectorized operations, reshaping, array attributes, and statistics | A store sales mini-project with 10 tasks and a bonus exercise |
+| [Day 13](Day-13/README.md) | NumPy practice and comprehensive revision of Python fundamentals, collections, functions, error handling, and data analysis | 6 NumPy exercises and 15 practical tasks, including a supermarket sales analysis |
 | [Revision — Days 01–05](Revision-01-05/README.md) | Combined practice from the first five days | Ten practical questions covering fundamentals, input, calculations, strings, conditions, and `for` loops |
 
 ## Repository Structure
