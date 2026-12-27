@@ -4,7 +4,7 @@ This section introduces the Pandas library and applies it to structured data usi
 
 ## Notebook
 
-[Day 14 — Pandas Classwork](Notebooks/Day_14_Pandas_Classwork.ipynb)
+[Day 14 — Pandas Classwork](Notebooks/Day_14_Pandas_Exercises.ipynb)
 
 ## Topics Covered
 
@@ -31,9 +31,8 @@ The notebook contains four tasks:
 
 The notebook is preserved as submitted. The following points are worth revisiting:
 
-1. **Task 1 — median:** the code uses `np.mean(sales)` for the median calculation. Use `np.median(sales)` to calculate the actual median.
-2. **Task 1 — modified array:** `sales[sales > 300] = 0` changes the original array. The subsequent standard deviation is therefore calculated from the modified values. If the intention is to calculate it from the original sales, calculate it before replacing values or keep a copy.
-3. **Task 4 — quantity condition:** the task asks for `Quantity > 2`, while the final filter uses `Quantity >= 2`. Use `>` if the task wording is the intended condition.
+1. **Task 1 — modified array:** `sales[sales > 300] = 0` changes the original array. The subsequent standard deviation is therefore calculated from the modified values. If the intention is to calculate it from the original sales, calculate it before replacing values or keep a copy.
+2. **Task 4 — quantity condition:** the task asks for `Quantity > 2`, while the final filter uses `Quantity >= 2`. Use `>` if the task wording is the intended condition.
 
 ## Tools
 
