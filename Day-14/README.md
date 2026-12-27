@@ -4,7 +4,7 @@ This section introduces the Pandas library and applies it to structured data usi
 
 ## Notebook
 
-[Day 14 — Pandas Classwork](Notebooks/Day_14_Pandas_Exercises.ipynb)
+[Day 14 — Pandas Exercises](Notebooks/Day_14_Pandas_Exercises.ipynb)
 
 ## Topics Covered
 
