@@ -1,6 +1,6 @@
 # Comprehensive Python & Data Analytics Revision
 
-A 15-question revision notebook covering the Python topics studied so far, from programming fundamentals to NumPy and Pandas.
+A 15-question revision notebook covering the Python topics studied so far, from programming fundamentals to NumPy and Pandas. The exercises combine previously learned concepts into one practical review.
 
 ## Topics Covered
 
@@ -45,7 +45,9 @@ The notebook contains 15 questions with solutions and examples:
 
 ## Dataset Requirement
 
-Question 15 reads a CSV file named `pandas_exam_dataset.csv`. Place this file in the appropriate Google Colab environment before running that section. The CSV dataset is referenced by the notebook but is not included in this folder.
+Question 15 reads the CSV file from `/content/pandas_exam_dataset.csv`. Upload this file to the Google Colab session before running that section.
+
+**Note:** The question text refers to the dataset as `students.csv`, while the notebook's `pd.read_csv()` code uses `pandas_exam_dataset.csv`. The code's filename is the one required to run the notebook as currently written. The CSV file is not included in this folder.
 
 ## Tools
 

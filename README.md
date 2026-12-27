@@ -2,7 +2,7 @@
 
 A collection of Python exercises and beginner projects completed as part of my Data Analytics learning journey.
 
-This repository documents my practical progress from Python fundamentals to data-oriented problem solving. Each learning day contains Google Colab notebooks with task descriptions, solutions, and example outputs. A separate revision section brings together practical exercises from the first five days.
+This repository documents my practical progress from Python fundamentals to data-oriented problem solving. Each learning day contains Google Colab notebooks with task descriptions, solutions, and example outputs. Revision sections bring together practical exercises across multiple topics.
 
 ## Learning Progress
 
@@ -22,7 +22,8 @@ This repository documents my practical progress from Python fundamentals to data
 | [Day 12](Day-12/README.md) | NumPy arrays, aggregation, Boolean indexing, vectorized operations, reshaping, array attributes, and statistics | A store sales mini-project with 10 tasks and a bonus exercise |
 | [Day 13](Day-13/README.md) | NumPy practice and comprehensive revision of Python fundamentals, collections, functions, error handling, and data analysis | 6 NumPy exercises and 15 practical tasks, including a supermarket sales analysis |
 | [Day 14](Day-14/README.md) | Pandas fundamentals: Series, DataFrames, data inspection, column selection, Boolean filtering, and descriptive statistics | 4 Pandas tasks covering NumPy review, student scores, employee data, and a product sales mini-analysis |
-| [Revision — Days 01–05](Revision-01-05/README.md) | Combined practice from the first five days | Ten practical questions covering fundamentals, input, calculations, strings, conditions, and `for` loops |\n| [Comprehensive Revision](Comprehensive-Revision/README.md) | Comprehensive review of Python fundamentals, collections, functions, NumPy, and Pandas | 15 questions covering all topics studied so far, from variables and control flow to CSV analysis |
+| [Revision — Days 01–05](Revision-01-05/README.md) | Combined practice from the first five days | Ten practical questions covering fundamentals, input, calculations, strings, conditions, and `for` loops |
+| [Comprehensive Revision](Comprehensive-Revision/README.md) | Comprehensive review of Python fundamentals, collections, functions, NumPy, and Pandas | 15 questions covering all topics studied so far, from variables and control flow to CSV analysis |
 
 ## Repository Structure
 
@@ -71,6 +72,9 @@ python-data-analytics-portfolio/
 │   ├── Notebooks/
 │   └── README.md
 ├── Revision-01-05/
+│   ├── Notebooks/
+│   └── README.md
+├── Comprehensive-Revision/
 │   ├── Notebooks/
 │   └── README.md
 └── README.md
