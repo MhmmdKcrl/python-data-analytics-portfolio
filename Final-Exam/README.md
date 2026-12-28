@@ -35,7 +35,7 @@ The notebook includes 15 questions:
 
 ## Files
 
-- [Python Final Notebook](Notebooks/Python_Tasks.ipynb)
+- [Python Final Notebook](Notebooks/Python_Final_Tasks.ipynb)
 
 ## Notes
 
