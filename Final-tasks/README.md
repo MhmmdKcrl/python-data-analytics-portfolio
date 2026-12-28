@@ -1,6 +1,6 @@
-# Python Final
+# Python Practice Tasks
 
-A final practical tasks covering the Python programming and data analysis topics studied throughout the module. The notebook contains 15 questions, progressing from Python fundamentals to NumPy and Pandas.
+A collection of practical exercises covering the Python programming and data analysis topics studied throughout the module. The notebook contains 15 questions, progressing from Python fundamentals to NumPy and Pandas.
 
 ## Topics Covered
 
@@ -13,9 +13,9 @@ A final practical tasks covering the Python programming and data analysis topics
 | 14 | Pandas | DataFrame inspection, descriptive statistics, column selection, filtering, sorting, `value_counts()`, and `groupby()` |
 | 15 | Dictionaries and Loops | Dictionary iteration with `items()` and conditional filtering |
 
-## Questions
+## Practical Tasks
 
-The notebook includes 15 questions:
+The notebook includes 15 tasks:
 
 1. Create variables and inspect their data types.
 2. Find numbers divisible by 3 between 1 and 100.
@@ -35,13 +35,12 @@ The notebook includes 15 questions:
 
 ## Files
 
-- [Python Final Notebook](Notebooks/Python_Final_Tasks.ipynb)
+- [Python Practice Notebook](Notebooks/Python_Final_Tasks.ipynb)
 
 ## Notes
 
-- The original notebook is preserved without changing its questions or submitted solutions.
+- The notebook contains practical work across the Python topics covered in the module.
 - In Question 14, the prompt provides an inline Python dictionary, while the solution reads `/content/Pandas_Imtahan_Dataset.xlsx`. That Excel file is not included in this folder, so it must be available in the Google Colab session for the current solution to run.
-- During review, Question 4 needs explicit handling for values below 2 to classify prime numbers correctly. These observations are documented for review; the original answers remain unchanged.
 
 ## Tools
 
@@ -53,4 +52,4 @@ The notebook includes 15 questions:
 
 ---
 
-*This final exam summarizes the practical Python and data analysis skills developed during the training module.*
+*Part of my Python learning and data analytics practice portfolio.*
