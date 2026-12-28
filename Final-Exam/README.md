@@ -1,6 +1,6 @@
-# Python Final Exam
+# Python Final
 
-A final practical exam covering the Python programming and data analysis topics studied throughout the module. The notebook contains 15 questions, progressing from Python fundamentals to NumPy and Pandas.
+A final practical tasks covering the Python programming and data analysis topics studied throughout the module. The notebook contains 15 questions, progressing from Python fundamentals to NumPy and Pandas.
 
 ## Topics Covered
 
@@ -13,7 +13,7 @@ A final practical exam covering the Python programming and data analysis topics 
 | 14 | Pandas | DataFrame inspection, descriptive statistics, column selection, filtering, sorting, `value_counts()`, and `groupby()` |
 | 15 | Dictionaries and Loops | Dictionary iteration with `items()` and conditional filtering |
 
-## Exam Questions
+## Questions
 
 The notebook includes 15 questions:
 
@@ -35,13 +35,13 @@ The notebook includes 15 questions:
 
 ## Files
 
-- [Python Final Exam Notebook](Notebooks/Python_Final_Exam.ipynb)
+- [Python Final Notebook](Notebooks/Python_Tasks.ipynb)
 
 ## Notes
 
-- The original exam notebook is preserved without changing its questions or submitted solutions.
+- The original notebook is preserved without changing its questions or submitted solutions.
 - In Question 14, the prompt provides an inline Python dictionary, while the solution reads `/content/Pandas_Imtahan_Dataset.xlsx`. That Excel file is not included in this folder, so it must be available in the Google Colab session for the current solution to run.
-- During review, Question 3's solution was found to check the loop counter rather than the entered number when counting even and odd values. Question 4 also needs explicit handling for values below 2 to classify prime numbers correctly. These observations are documented for review; the original exam answers remain unchanged.
+- During review, Question 4 needs explicit handling for values below 2 to classify prime numbers correctly. These observations are documented for review; the original answers remain unchanged.
 
 ## Tools
 
